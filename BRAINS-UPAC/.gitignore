@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+venv_brains/
+
+# Bases de donnees
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+
+# Donnees personnelles et biometriques
+brains_data/
+photos/
+signatures/
+empreintes_simulees/
+data/
+exports/
+backups/
+
+# Secrets
+.env
+.env.*
+secrets/
+config_local.py
+
+# Fichiers temporaires
+.DS_Store
+Thumbs.db
